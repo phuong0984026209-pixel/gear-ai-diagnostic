@@ -264,3 +264,19 @@ npm run test:e2e            # 如環境有 Chrome，跑埋端到端驗收
 
 - **v1.0（2026-12-17）** — 產品化：配置 CONFIG、私隱說明、報告列印版式、分享／WhatsApp／Email 傳送、了解 GEAR 連結、修改答案、產品 footer、favicon／meta；連同使用者說明。內容原封不動保留為 `classic.html`。
 - **遊戲版（GEAR 目的探索之旅）** — 新增 React 19 + Phaser 3 互動遊戲版：星空浮島世界、程序生成角色／地標／粒子／音效、逐題 RPG 對話卡、HUD 寶石槽、站點光路、四角度慶祝、localStorage 續玩（`gear_consult_diag_game_v1`）、Vite 單檔 build、`npm run verify:content` 同 headless Chrome 端到端測試（236 項檢查）。
+
+---
+
+## 管線回測（Pipeline Backtest）
+
+本庫已接入共用 runner（`scripts/pipeline_backtest.py`）＋可重跑案例檔 `pipeline-checks/gear-ai-diagnostic.遊戲診斷.json`（5 個 required case：`npm ci`、單檔 build、內容一致性、成品契約、headless Chrome e2e 236 項）。
+
+```bash
+python3 scripts/pipeline_backtest.py \
+  --cases "pipeline-checks/gear-ai-diagnostic.遊戲診斷.json" \
+  --json-out pipeline-checks/evidence/2026-12-26-backtest.json
+```
+
+- 退出碼 0＝全部 required case PASS；`pass: true`。實跑證據：`pipeline-checks/evidence/2026-12-26-backtest.json`。
+- `product-contract` case（`pipeline-checks/helpers/check_product.py`）pin 住 `classic.html` 的 SHA256（原 v1.0 正本），並檢查 root `index.html` 關鍵內容同零靜態外部引用。
+- 案例檔內容改動按平台公約要經人審；e2e case 會重寫 `screenshots/` 同 `app/e2e-results.json`，跑完可用 `git checkout -- screenshots app/e2e-results.json` 還原。

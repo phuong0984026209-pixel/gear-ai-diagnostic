@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "repo": "gear-ai-diagnostic",
+  "pipeline": "遊戲診斷問卷",
+  "cases": [
+    {
+      "id": "deps-install",
+      "title": "npm ci 安裝 app 依賴（由乾淨 clone 可重跑）",
+      "required": true,
+      "cwd": "app",
+      "command": [
+        "npm",
+        "ci",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "timeout_sec": 300,
+      "expect": {
+        "exit_code": 0
+      }
+    },
+    {
+      "id": "build-game-singlefile",
+      "title": "npm run build 重建遊戲版單檔並複製到 root index.html",
+      "required": true,
+      "cwd": "app",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "timeout_sec": 180,
+      "expect": {
+        "exit_code": 0,
+        "stdout_contains": [
+          "已複製單檔"
+        ]
+      }
+    },
+    {
+      "id": "verify-content-parity",
+      "title": "內容驗證：CONFIG／STEPS／HINTS／PERSONAS／ANGLES／LEVELS／STATE／CHALLENGE 與 classic.html 一致，單檔無外部引用及 <4MB",
+      "required": true,
+      "cwd": "app",
+      "command": [
+        "node",
+        "scripts/verify-content.mjs"
+      ],
+      "timeout_sec": 90,
+      "expect": {
+        "exit_code": 0,
+        "stdout_contains": [
+          "內容驗證全部通過"
+        ]
+      }
+    },
+    {
+      "id": "product-contract",
+      "title": "成品契約：classic.html SHA256 pin（原 v1.0）＋ root index.html 關鍵內容及零靜態外部引用",
+      "required": true,
+      "command": [
+        "python3",
+        "pipeline-checks/helpers/check_product.py"
+      ],
+      "timeout_sec": 60,
+      "expect": {
+        "exit_code": 0,
+        "stdout_contains": [
+          "RESULT: PASS"
+        ]
+      }
+    },
+    {
+      "id": "e2e-game-flow",
+      "title": "headless Chrome e2e：打工 8 站／創業 9 站／必答／續玩／修改答案／報告與 WhatsApp、Email 連結／手機排版，236 項",
+      "required": true,
+      "cwd": "app",
+      "command": [
+        "node",
+        "scripts/e2e-test.mjs"
+      ],
+      "timeout_sec": 300,
+      "expect": {
+        "exit_code": 0,
+        "stdout_contains": [
+          "全部通過：236 / 236"
+        ]
+      }
+    }
+  ]
+}

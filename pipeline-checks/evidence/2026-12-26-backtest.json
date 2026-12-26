@@ -1,0 +1,369 @@
+{
+  "schema_version": "1.0",
+  "repo": "gear-ai-diagnostic",
+  "repo_root": "/Users/yinnamcheung/Desktop/AI顧問診斷產品",
+  "branch": "main",
+  "head_sha": "213fa100",
+  "remote_url": "https://github.com/phuong0984026209-pixel/gear-ai-diagnostic.git",
+  "pipeline": "遊戲診斷問卷",
+  "case_file": "pipeline-checks/gear-ai-diagnostic.遊戲診斷.json",
+  "case_file_sha256": "8abb6d0f6d96a621ccf232d31fa7bf654732321fbd31b64fb1e7fc0facb20d87",
+  "mode": "run",
+  "status": "PASS",
+  "blocked": false,
+  "blocked_reason": null,
+  "started_at": "2026-12-26T13:05:30+00:00",
+  "finished_at": "2026-12-26T13:07:21+00:00",
+  "summary": {
+    "total": 5,
+    "required": 5,
+    "passed": 5,
+    "failed": 0,
+    "timed_out": 0,
+    "errors": 0,
+    "required_failed": 0,
+    "duration_sec": 110.469
+  },
+  "cases": [
+    {
+      "id": "deps-install",
+      "title": "npm ci 安裝 app 依賴（由乾淨 clone 可重跑）",
+      "required": true,
+      "command": [
+        "npm",
+        "ci",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "command_sha256": "d9c914cdff52e1216a0ba68b8be0cceed5319fcfbfd5e2937376e11002d28268",
+      "cwd": "app",
+      "timeout_sec": 300,
+      "status": "PASS",
+      "exit_code": 0,
+      "duration_sec": 5.518,
+      "stdout": {
+        "bytes": 25,
+        "total_lines": 2,
+        "sha256": "34c01b85cc738e030ee9220f8f902fb8b664fe34a63d06d0a92875d0a23ef176",
+        "truncated": false,
+        "head": [
+          "",
+          "added 68 packages in 5s"
+        ],
+        "tail": []
+      },
+      "stderr": {
+        "bytes": 385,
+        "total_lines": 5,
+        "sha256": "f50fba42967dbe2366406630060fdfcd7d0ac0d79a789d9404796e004a6a73fe",
+        "truncated": false,
+        "head": [
+          "npm warn allow-scripts 2 packages have install scripts not yet covered by allowScripts:",
+          "npm warn allow-scripts   esbuild@0.25.12 (postinstall: node install.js)",
+          "npm warn allow-scripts   fsevents@2.3.3 (install: (install scripts present))",
+          "npm warn allow-scripts",
+          "npm warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow."
+        ],
+        "tail": []
+      },
+      "checks": {
+        "exit_code": {
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        "stdout_contains": [],
+        "stdout_not_contains": [],
+        "artifacts": []
+      },
+      "reasons": [],
+      "spawn_error": null
+    },
+    {
+      "id": "build-game-singlefile",
+      "title": "npm run build 重建遊戲版單檔並複製到 root index.html",
+      "required": true,
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "command_sha256": "9adf315bbd4238afbdfe1554bc58cc5a41b1dcd01b14668a68ba9cde3b462993",
+      "cwd": "app",
+      "timeout_sec": 180,
+      "status": "PASS",
+      "exit_code": 0,
+      "duration_sec": 9.552,
+      "stdout": {
+        "bytes": 503,
+        "total_lines": 16,
+        "sha256": "168b0d3ea941ac74e5d0d00e2b58cc844ca409d5ece6799edd780ff069cdef36",
+        "truncated": false,
+        "head": [
+          "",
+          "> gear-purpose-journey@1.0.0 build",
+          "> vite build && node scripts/build-root.mjs",
+          "",
+          "vite v6.4.6 building for production...",
+          "transforming...",
+          "✓ 44 modules transformed.",
+          "rendering chunks...",
+          "[plugin vite:singlefile] ",
+          "",
+          "[plugin vite:singlefile] Inlining: index-BziTbceV.js",
+          "[plugin vite:singlefile] Inlining: style-BhEK8Tyu.css",
+          "computing gzip size...",
+          "dist/index.html  1,826.20 kB │ gzip: 450.11 kB",
+          "✓ built in 7.25s",
+          "已複製單檔到 /Users/yinnamcheung/Desktop/AI顧問診斷產品/index.html（1783.4 KB）"
+        ],
+        "tail": []
+      },
+      "stderr": {
+        "bytes": 0,
+        "total_lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "truncated": false,
+        "head": [],
+        "tail": []
+      },
+      "checks": {
+        "exit_code": {
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        "stdout_contains": [
+          {
+            "needle": "已複製單檔",
+            "found": true
+          }
+        ],
+        "stdout_not_contains": [],
+        "artifacts": []
+      },
+      "reasons": [],
+      "spawn_error": null
+    },
+    {
+      "id": "verify-content-parity",
+      "title": "內容驗證：CONFIG／STEPS／HINTS／PERSONAS／ANGLES／LEVELS／STATE／CHALLENGE 與 classic.html 一致，單檔無外部引用及 <4MB",
+      "required": true,
+      "command": [
+        "node",
+        "scripts/verify-content.mjs"
+      ],
+      "command_sha256": "fe70827c5e192db13fe5e5d8246bde3d68bca3807f24999bae0e9c70046ea133",
+      "cwd": "app",
+      "timeout_sec": 90,
+      "status": "PASS",
+      "exit_code": 0,
+      "duration_sec": 0.069,
+      "stdout": {
+        "bytes": 503,
+        "total_lines": 20,
+        "sha256": "a87f8ee73a1620e0a137fda09764fcc21b0e79be8eb93b110066f9ccb3cc5154",
+        "truncated": false,
+        "head": [
+          "PASS CONFIG",
+          "PASS STORE",
+          "PASS STEPS",
+          "PASS HINTS",
+          "PASS PERSONAS",
+          "PASS ANGLES",
+          "PASS ANGLE_ORDER",
+          "PASS ANGLE_LABEL",
+          "PASS LEVELS",
+          "PASS STATE_INFO",
+          "PASS CHALLENGE_INFO",
+          "PASS STEPS.founder.when 行為一致",
+          "HINTS 題目提示數：33",
+          "STEPS 總題數：33（why:3, now:6, reflect:0, G:4, E:4, A:3, R:3, bg:7, founder:3）",
+          "PASS root index.html 無外部 script/css/img/font 標籤",
+          "PASS root index.html CSS 無外部 url()",
+          "PASS root index.html 大小 1783.4 KB < 4MB",
+          "classic.html 大小：62.0 KB",
+          "",
+          "內容驗證全部通過"
+        ],
+        "tail": []
+      },
+      "stderr": {
+        "bytes": 0,
+        "total_lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "truncated": false,
+        "head": [],
+        "tail": []
+      },
+      "checks": {
+        "exit_code": {
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        "stdout_contains": [
+          {
+            "needle": "內容驗證全部通過",
+            "found": true
+          }
+        ],
+        "stdout_not_contains": [],
+        "artifacts": []
+      },
+      "reasons": [],
+      "spawn_error": null
+    },
+    {
+      "id": "product-contract",
+      "title": "成品契約：classic.html SHA256 pin（原 v1.0）＋ root index.html 關鍵內容及零靜態外部引用",
+      "required": true,
+      "command": [
+        "python3",
+        "pipeline-checks/helpers/check_product.py"
+      ],
+      "command_sha256": "5669ac5761daa69f29a713abdb09fe039ba87e675149433f63aa092e7a0ff99e",
+      "cwd": ".",
+      "timeout_sec": 60,
+      "status": "PASS",
+      "exit_code": 0,
+      "duration_sec": 0.079,
+      "stdout": {
+        "bytes": 369,
+        "total_lines": 11,
+        "sha256": "4a521a3d062ed17203f53d435d0f099a9941e12a40111188c38c7cff1638daa5",
+        "truncated": false,
+        "head": [
+          "PASS classic.html 存在",
+          "PASS classic.html SHA256 pin = 原 v1.0",
+          "PASS root index.html 存在",
+          "PASS root index.html 大小 > 1MB",
+          "PASS index.html 含 GEAR 目的探索之旅",
+          "PASS index.html 含 85293841048",
+          "PASS index.html 含 delicclub@gmail.com",
+          "PASS index.html 含 classic.html",
+          "PASS index.html 無靜態外部 href/src",
+          "PASS index.html CSS 無外部 url(http",
+          "RESULT: PASS"
+        ],
+        "tail": []
+      },
+      "stderr": {
+        "bytes": 0,
+        "total_lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "truncated": false,
+        "head": [],
+        "tail": []
+      },
+      "checks": {
+        "exit_code": {
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        "stdout_contains": [
+          {
+            "needle": "RESULT: PASS",
+            "found": true
+          }
+        ],
+        "stdout_not_contains": [],
+        "artifacts": []
+      },
+      "reasons": [],
+      "spawn_error": null
+    },
+    {
+      "id": "e2e-game-flow",
+      "title": "headless Chrome e2e：打工 8 站／創業 9 站／必答／續玩／修改答案／報告與 WhatsApp、Email 連結／手機排版，236 項",
+      "required": true,
+      "command": [
+        "node",
+        "scripts/e2e-test.mjs"
+      ],
+      "command_sha256": "e4d14dd54d38db9998d3ae37a180ea307b1c27d072cf273cb45ca80daabd8496",
+      "cwd": "app",
+      "timeout_sec": 300,
+      "status": "PASS",
+      "exit_code": 0,
+      "duration_sec": 95.251,
+      "stdout": {
+        "bytes": 9923,
+        "total_lines": 268,
+        "sha256": "3b2dc03aa1d7106837cab6be537bc10b1cca7455a1cbf6cd8be0ecd130e40f6b",
+        "truncated": true,
+        "head": [
+          "",
+          "=== Desktop 1440×900：Landing ===",
+          "  PASS Landing 大標題",
+          "  PASS Landing 副文（流程＋時間）",
+          "  PASS Landing 副文（約 8–10 分鐘、8 站）",
+          "  PASS Landing 四角度 chips 有 4 個",
+          "  PASS chip G · 目標",
+          "  PASS chip E · 架構",
+          "  PASS chip A · 代理",
+          "  PASS chip R · 例行",
+          "  PASS Landing 私隱聲明",
+          "  PASS Landing 私隱（只存裝置）",
+          "  PASS Landing 私隱（唔會上傳）",
+          "  PASS Landing 有「開始旅程」",
+          "  PASS Landing 有 classic.html 連結",
+          "  PASS Phaser canvas 已建立",
+          "  PASS Phaser scene 處於 landing mode",
+          "  PASS Landing 無橫向溢出",
+          "",
+          "=== Desktop：開始旅程 + Station 1 why + 必答檢查 + AI 說明 ==="
+        ],
+        "tail": [
+          "",
+          "=== Mobile 390×844：報告排版 ===",
+          "  PASS Mobile 報告無橫向溢出",
+          "  PASS Mobile 報告雷達圖正常",
+          "  PASS Mobile 報告按鈕全部喺 viewport 內",
+          "  PASS Mobile 390×844：console 無 error",
+          "  PASS Mobile 390×844：無 uncaught exception",
+          "  PASS Mobile 390×844：Network 無外部 http(s) 請求",
+          "",
+          "=== prefers-reduced-motion：可正常運作 ===",
+          "  PASS reduced-motion 有傳入 Phaser scene",
+          "  PASS why 最後一題按鈕係「完成此站」",
+          "  PASS reduced-motion 下流程照跑",
+          "  PASS reduced-motion：console 無 error",
+          "  PASS reduced-motion：無 uncaught exception",
+          "  PASS reduced-motion：Network 無外部 http(s) 請求",
+          "",
+          "================================================",
+          "全部通過：236 / 236 項檢查（95.2s）",
+          "截圖目錄：/Users/yinnamcheung/Desktop/AI顧問診斷產品/screenshots"
+        ]
+      },
+      "stderr": {
+        "bytes": 0,
+        "total_lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "truncated": false,
+        "head": [],
+        "tail": []
+      },
+      "checks": {
+        "exit_code": {
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        "stdout_contains": [
+          {
+            "needle": "全部通過：236 / 236",
+            "found": true
+          }
+        ],
+        "stdout_not_contains": [],
+        "artifacts": []
+      },
+      "reasons": [],
+      "spawn_error": null
+    }
+  ],
+  "pass": true
+}
