@@ -1,0 +1,26 @@
+{
+  "name": "gear-purpose-journey",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "GEAR 目的探索之旅 — React + Phaser 互動遊戲版（單檔離線 build）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/build-root.mjs",
+    "build:app": "vite build",
+    "build:root": "node scripts/build-root.mjs",
+    "preview": "vite preview",
+    "test:e2e": "node scripts/e2e-test.mjs",
+    "verify:content": "node scripts/verify-content.mjs"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5",
+    "vite-plugin-singlefile": "^2.2.0"
+  }
+}

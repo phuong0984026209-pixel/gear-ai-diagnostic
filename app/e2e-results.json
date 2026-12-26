@@ -1,0 +1,1423 @@
+{
+  "passed": 236,
+  "total": 236,
+  "results": [
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "Landing 大標題",
+      "ok": true,
+      "detail": "missing: 先諗清楚你心底想做嘅事，再諗 AI 點幫你。 in: 先諗清楚你心底想做嘅事，再諗 AI 點幫你。"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "Landing 副文（流程＋時間）",
+      "ok": true,
+      "detail": "missing: 先整理目的 in: 先整理目的（目的／現況／目的整理），再用 GEAR 四角度（G 目標／E 架構／A 代理／R 例行）評估，最後出報告。約 8–10 分鐘、8 站（創業加問 1 站）。"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "Landing 副文（約 8–10 分鐘、8 站）",
+      "ok": true,
+      "detail": "missing: 約 8–10 分鐘、8 站（創業加問 1 站） in: 先整理目的（目的／現況／目的整理），再用 GEAR 四角度（G 目標／E 架構／A 代理／R 例行）評估，最後出報告。約 8–10 分鐘、8 站（創業加問 1 站）。"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "Landing 四角度 chips 有 4 個",
+      "ok": true,
+      "detail": "[\"GG · 目標你點知 AI 真係幫到你嗰件事？\",\"EE · 架構你做得好嘅判斷，而家放喺邊？\",\"AA · 代理邊部分你想自己做？邊部分交俾 AI？\",\"RR · 例行點樣驗證，再改善下一次？\"]"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "chip G · 目標",
+      "ok": true,
+      "detail": "missing: G · 目標 in: GG · 目標你點知 AI 真係幫到你嗰件事？"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "chip E · 架構",
+      "ok": true,
+      "detail": "missing: E · 架構 in: EE · 架構你做得好嘅判斷，而家放喺邊？"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "chip A · 代理",
+      "ok": true,
+      "detail": "missing: A · 代理 in: AA · 代理邊部分你想自己做？邊部分交俾 AI？"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "chip R · 例行",
+      "ok": true,
+      "detail": "missing: R · 例行 in: RR · 例行點樣驗證，再改善下一次？"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "Landing 私隱聲明",
+      "ok": true,
+      "detail": "missing: 私隱 in: 私隱：你嘅答案只會存喺你部裝置，唔會上傳。要俾顧問睇，填完之後按「分享／傳送結果」。"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "Landing 私隱（只存裝置）",
+      "ok": true,
+      "detail": "missing: 只會存喺你部裝置 in: 私隱：你嘅答案只會存喺你部裝置，唔會上傳。要俾顧問睇，填完之後按「分享／傳送結果」。"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "Landing 私隱（唔會上傳）",
+      "ok": true,
+      "detail": "missing: 唔會上傳 in: 私隱：你嘅答案只會存喺你部裝置，唔會上傳。要俾顧問睇，填完之後按「分享／傳送結果」。"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "Landing 有「開始旅程」",
+      "ok": true,
+      "detail": "[{\"text\":\"開始旅程\",\"act\":\"start\",\"href\":null},{\"text\":\"切換文字版 → classic.html\",\"act\":\"classic\",\"href\":\"classic.html\"}]"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "Landing 有 classic.html 連結",
+      "ok": true,
+      "detail": "{\"text\":\"切換文字版 → classic.html\",\"act\":\"classic\",\"href\":\"classic.html\"}"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "Phaser canvas 已建立",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "Phaser scene 處於 landing mode",
+      "ok": true,
+      "detail": "landing"
+    },
+    {
+      "section": "Desktop 1440×900：Landing",
+      "name": "Landing 無橫向溢出",
+      "ok": true,
+      "detail": "{\"sw\":1440,\"cw\":1440,\"iw\":1440,\"sh\":900,\"ih\":900}"
+    },
+    {
+      "section": "Desktop：開始旅程 + Station 1 why + 必答檢查 + AI 說明",
+      "name": "HUD 寶石槽 4 粒未亮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：開始旅程 + Station 1 why + 必答檢查 + AI 說明",
+      "name": "必答未答有錯誤提示",
+      "ok": true,
+      "detail": "請先填寫呢題。"
+    },
+    {
+      "section": "Desktop：開始旅程 + Station 1 why + 必答檢查 + AI 說明",
+      "name": "必答未答仍停在第 1 題",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：開始旅程 + Station 1 why + 必答檢查 + AI 說明",
+      "name": "錯誤時有 .err 樣式",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：開始旅程 + Station 1 why + 必答檢查 + AI 說明",
+      "name": "AI 說明預設收起",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：開始旅程 + Station 1 why + 必答檢查 + AI 說明",
+      "name": "AI 說明展開顯示原 HINTS.p1",
+      "ok": true,
+      "detail": "missing: 唔使諗「做唔做到」住，亦唔使同工作有關 in: 唔使諗「做唔做到」住，亦唔使同工作有關。寫你真心想做嘅事——可以係一個 project、一種生活狀態、或者一個你想改變嘅處境。"
+    },
+    {
+      "section": "Desktop：開始旅程 + Station 1 why + 必答檢查 + AI 說明",
+      "name": "AI 說明可收起",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：開始旅程 + Station 1 why + 必答檢查 + AI 說明",
+      "name": "why 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "Desktop：開始旅程 + Station 1 why + 必答檢查 + AI 說明",
+      "name": "答完 why 角色自動行到 now 站附近",
+      "ok": true,
+      "detail": "{\"p\":{\"x\":567.9803414125823,\"y\":1022.4599521598807},\"d\":84.63757185261805}"
+    },
+    {
+      "section": "Desktop：now 站必答（單選）+ reload 續玩",
+      "name": "單選必答未答錯誤訊息",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：now 站必答（單選）+ reload 續玩",
+      "name": "Reload 後 landing 有「繼續旅程」",
+      "ok": true,
+      "detail": "[\"繼續旅程\",\"重新開始\"]"
+    },
+    {
+      "section": "Desktop：now 站必答（單選）+ reload 續玩",
+      "name": "Reload 後 landing 有「重新開始」",
+      "ok": true,
+      "detail": "[\"繼續旅程\",\"重新開始\"]"
+    },
+    {
+      "section": "Desktop：now 站必答（單選）+ reload 續玩",
+      "name": "Reload 後顯示上次進度（第 2 站）",
+      "ok": true,
+      "detail": "missing: 第 2 / 8 站 in: 上次進度：第 2 / 8 站 · 已自動儲存"
+    },
+    {
+      "section": "Desktop：now 站必答（單選）+ reload 續玩",
+      "name": "Reload 續玩返原本站／原本題（p5，第 2 / 6 題）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：now 站必答（單選）+ reload 續玩",
+      "name": "Reload 後 p4 答案仍在（time）",
+      "ok": true,
+      "detail": "time"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "now 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "HUD 按鈕文字係「前往下一站」",
+      "ok": true,
+      "detail": "missing: 前往下一站 in: 前往下一站"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "答完 now 後 now 站亮起（visited）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：你想做成嘅事",
+      "ok": true,
+      "detail": "missing: 你想做成嘅事 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：開一間自己話事嘅設計工作室",
+      "ok": true,
+      "detail": "missing: 開一間自己話事嘅設計工作室 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：點解對你重要",
+      "ok": true,
+      "detail": "missing: 點解對你重要 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：想有返時間陪家人，亦想證明自己嘅",
+      "ok": true,
+      "detail": "missing: 想有返時間陪家人，亦想證明自己嘅方法得 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：未來 12 個月嘅重點",
+      "ok": true,
+      "detail": "missing: 未來 12 個月嘅重點 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：一年內接到 5 個長期客戶",
+      "ok": true,
+      "detail": "missing: 一年內接到 5 個長期客戶 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：你而家最卡",
+      "ok": true,
+      "detail": "missing: 你而家最卡 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：唔夠時間",
+      "ok": true,
+      "detail": "missing: 唔夠時間 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：呢件事進行到",
+      "ok": true,
+      "detail": "missing: 呢件事進行到 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：已經開始",
+      "ok": true,
+      "detail": "missing: 已經開始 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：你最唔想犧牲",
+      "ok": true,
+      "detail": "missing: 你最唔想犧牲 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：家庭時間",
+      "ok": true,
+      "detail": "missing: 家庭時間 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：你嘅目的狀態",
+      "ok": true,
+      "detail": "missing: 你嘅目的狀態 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：延緩（探索緊、未承諾）",
+      "ok": true,
+      "detail": "missing: 延緩（探索緊、未承諾） in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：你最投入嘅一刻",
+      "ok": true,
+      "detail": "missing: 你最投入嘅一刻 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 顯示：同第一個客人傾完，佢話終於有人明",
+      "ok": true,
+      "detail": "missing: 同第一個客人傾完，佢話終於有人明佢想要咩 in: 你想做成嘅事開一間自己話事嘅設計工作室點解對你重要想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點一年內接到 5 個長期客戶你而家最卡唔夠時間呢件事進行到已經開始你最唔想犧牲家庭時間你嘅目的狀態延緩（探索緊、未承諾）你最投入嘅一刻同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：now → reflect",
+      "name": "Echo 頁有「係，繼續」",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：G / E / A / R 四角度塔",
+      "name": "G 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "Desktop：G / E / A / R 四角度塔",
+      "name": "完成 G 後 G 寶石亮起",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：G / E / A / R 四角度塔",
+      "name": "G/E/A/R 尚未全部完成時 R 未亮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：G / E / A / R 四角度塔",
+      "name": "E 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "Desktop：G / E / A / R 四角度塔",
+      "name": "完成 E 後 E 寶石亮起",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：G / E / A / R 四角度塔",
+      "name": "A 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "Desktop：G / E / A / R 四角度塔",
+      "name": "完成 A 後 A 寶石亮起",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：G / E / A / R 四角度塔",
+      "name": "完成 R 後 R 寶石亮起",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：G / E / A / R 四角度塔",
+      "name": "四粒寶石全亮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：bg 身份之門（employee 動態題）",
+      "name": "persona 有 3 個選項",
+      "ok": true,
+      "detail": "[{\"v\":\"employee\",\"t\":\"打工（受僱）\"},{\"v\":\"founder\",\"t\":\"創業（自己生意／一人公司）\"},{\"v\":\"enterprise\",\"t\":\"企業（有團隊／管理層）\"}]"
+    },
+    {
+      "section": "Desktop：bg 身份之門（employee 動態題）",
+      "name": "scope 題目跟 employee PERSONAS.scopeQ",
+      "ok": true,
+      "detail": "你嘅 AI 系統係為自己用，定係要同公司／同事夾？"
+    },
+    {
+      "section": "Desktop：bg 身份之門（employee 動態題）",
+      "name": "scope 選項 3 個",
+      "ok": true,
+      "detail": "[\"我自己一個用，唔使等批准\",\"要同上司或 IT 同事夾\",\"公司已經有 AI 規範\"]"
+    },
+    {
+      "section": "Desktop：bg 身份之門（employee 動態題）",
+      "name": "trade label 跟 employee",
+      "ok": true,
+      "detail": "你嘅工作或部門？"
+    },
+    {
+      "section": "Desktop：bg 身份之門（employee 動態題）",
+      "name": "trade placeholder 跟 employee",
+      "ok": true,
+      "detail": "例：市場部、會計、設計、教育"
+    },
+    {
+      "section": "Desktop：bg 身份之門（employee 動態題）",
+      "name": "team label 跟 employee",
+      "ok": true,
+      "detail": "你而家嘅團隊／部門有幾多人？"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告標題 badge = L3 · 落地陪跑",
+      "ok": true,
+      "detail": "L3 · 落地陪跑"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告 h2 = 跑通一次真工作",
+      "ok": true,
+      "detail": "跑通一次真工作"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告 lead 有稱呼",
+      "ok": true,
+      "detail": "missing: 陳大文，以下係圍繞你心底想做嘅事嘅初步診斷。 in: 陳大文，以下係圍繞你心底想做嘅事嘅初步診斷。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "目的 panel：你想做成",
+      "ok": true,
+      "detail": "missing: 你想做成：開一間自己話事嘅設計工作室 in: 你心底想做嘅事你想做成：開一間自己話事嘅設計工作室點解重要：想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點：一年內接到 5 個長期客戶現況：最卡：唔夠時間　·　進行到：已經開始　·　最唔想犧牲：家庭時間你最投入嘅一刻：同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "目的 panel：點解重要",
+      "ok": true,
+      "detail": "missing: 點解重要：想有返時間陪家人，亦想證明自己嘅方法得 in: 你心底想做嘅事你想做成：開一間自己話事嘅設計工作室點解重要：想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點：一年內接到 5 個長期客戶現況：最卡：唔夠時間　·　進行到：已經開始　·　最唔想犧牲：家庭時間你最投入嘅一刻：同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "目的 panel：12 個月重點",
+      "ok": true,
+      "detail": "missing: 未來 12 個月嘅重點：一年內接到 5 個長期客戶 in: 你心底想做嘅事你想做成：開一間自己話事嘅設計工作室點解重要：想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點：一年內接到 5 個長期客戶現況：最卡：唔夠時間　·　進行到：已經開始　·　最唔想犧牲：家庭時間你最投入嘅一刻：同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "目的 panel：現況 meta",
+      "ok": true,
+      "detail": "missing: 現況：最卡：唔夠時間　·　進行到：已經開始　·　最唔想犧牲：家庭時間 in: 你心底想做嘅事你想做成：開一間自己話事嘅設計工作室點解重要：想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點：一年內接到 5 個長期客戶現況：最卡：唔夠時間　·　進行到：已經開始　·　最唔想犧牲：家庭時間你最投入嘅一刻：同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "目的 panel：最投入一刻",
+      "ok": true,
+      "detail": "missing: 你最投入嘅一刻：同第一個客人傾完，佢話終於有人明佢想要咩 in: 你心底想做嘅事你想做成：開一間自己話事嘅設計工作室點解重要：想有返時間陪家人，亦想證明自己嘅方法得未來 12 個月嘅重點：一年內接到 5 個長期客戶現況：最卡：唔夠時間　·　進行到：已經開始　·　最唔想犧牲：家庭時間你最投入嘅一刻：同第一個客人傾完，佢話終於有人明佢想要咩"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "目的狀態 panel 標題",
+      "ok": true,
+      "detail": "missing: 你嘅目的狀態：延緩（探索緊、未承諾） in: 你嘅目的狀態：延緩（探索緊、未承諾）你一直學、一直睇，但未揀定或者未做出成品——知識唔缺，缺嘅係一次真正開始。建議：停止再睇新課程、新工具兩星期。揀一件你識做七成嘅事，做一個可以交俾真人睇嘅最細成品（一頁、一個模板、一次幫人做），唔使完美。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "目的狀態 desc",
+      "ok": true,
+      "detail": "missing: 你一直學、一直睇，但未揀定或者未做出成品 in: 你嘅目的狀態：延緩（探索緊、未承諾）你一直學、一直睇，但未揀定或者未做出成品——知識唔缺，缺嘅係一次真正開始。建議：停止再睇新課程、新工具兩星期。揀一件你識做七成嘅事，做一個可以交俾真人睇嘅最細成品（一頁、一個模板、一次幫人做），唔使完美。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "目的狀態 action",
+      "ok": true,
+      "detail": "missing: 停止再睇新課程、新工具兩星期 in: 你嘅目的狀態：延緩（探索緊、未承諾）你一直學、一直睇，但未揀定或者未做出成品——知識唔缺，缺嘅係一次真正開始。建議：停止再睇新課程、新工具兩星期。揀一件你識做七成嘅事，做一個可以交俾真人睇嘅最細成品（一頁、一個模板、一次幫人做），唔使完美。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "雷達圖 SVG 存在且可見",
+      "ok": true,
+      "detail": "{\"w\":320,\"labels\":[\"G 6/6\",\"E 4/6\",\"A 4/6\",\"R 5/6\"]}"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "雷達圖 4 個軸標籤分數正確",
+      "ok": true,
+      "detail": "[\"G 6/6\",\"E 4/6\",\"A 4/6\",\"R 5/6\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "四行分數列",
+      "ok": true,
+      "detail": "[\"G目標Growth & Goal Alignment6/6穩固\",\"E架構Engineering & Architecture4/6成形\",\"A代理Alignment & Agency4/6成形\",\"R例行Routine & Orchestration5/6穩固\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "分數列 G",
+      "ok": true,
+      "detail": "missing: G目標Growth & Goal Alignment6/6穩固 in: G目標Growth & Goal Alignment6/6穩固"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "分數列 E",
+      "ok": true,
+      "detail": "missing: E架構Engineering & Architecture4/6成形 in: E架構Engineering & Architecture4/6成形"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "分數列 A",
+      "ok": true,
+      "detail": "missing: A代理Alignment & Agency4/6成形 in: A代理Alignment & Agency4/6成形"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "分數列 R",
+      "ok": true,
+      "detail": "missing: R例行Routine & Orchestration5/6穩固 in: R例行Routine & Orchestration5/6穩固"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "總分 19 / 24",
+      "ok": true,
+      "detail": "missing: 總分 19 / 24 in: 總分 19 / 24　·　最大缺口：架構（E）"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "最大缺口：架構（E）",
+      "ok": true,
+      "detail": "missing: 最大缺口：架構（E） in: 總分 19 / 24　·　最大缺口：架構（E）"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "身份透鏡 heading",
+      "ok": true,
+      "detail": "missing: 以你「打工（受僱）」嚟講 in: 以你「打工（受僱）」嚟講你唔使等公司批准先開始。由你自己每週重複嘅工作入手，建立個人層面嘅知識庫同規則；公司機密同客戶資料就唔好放入未經批准嘅工具。你想由呢度入手：我自己一個用，唔使等批准"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "身份透鏡 lens",
+      "ok": true,
+      "detail": "missing: 你唔使等公司批准先開始 in: 以你「打工（受僱）」嚟講你唔使等公司批准先開始。由你自己每週重複嘅工作入手，建立個人層面嘅知識庫同規則；公司機密同客戶資料就唔好放入未經批准嘅工具。你想由呢度入手：我自己一個用，唔使等批准"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "身份透鏡 scope",
+      "ok": true,
+      "detail": "missing: 你想由呢度入手：我自己一個用，唔使等批准 in: 以你「打工（受僱）」嚟講你唔使等公司批准先開始。由你自己每週重複嘅工作入手，建立個人層面嘅知識庫同規則；公司機密同客戶資料就唔好放入未經批准嘅工具。你想由呢度入手：我自己一個用，唔使等批准"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "最大缺口 panel",
+      "ok": true,
+      "detail": "missing: 最大缺口：架構（E） in: 最大缺口：架構（E）有零散紀錄，但未有結構；要整理成一份可查、可以返到原件嘅知識庫。建議下一步：揀你講過嘅「一眼睇得出」例子，寫成一份帶例子同例外嘅標準，再試由結論返到原件。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "最大缺口 diag",
+      "ok": true,
+      "detail": "missing: 有零散紀錄，但未有結構；要整理成一份可查、可以返到原件嘅知識庫。 in: 最大缺口：架構（E）有零散紀錄，但未有結構；要整理成一份可查、可以返到原件嘅知識庫。建議下一步：揀你講過嘅「一眼睇得出」例子，寫成一份帶例子同例外嘅標準，再試由結論返到原件。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "最大缺口 fix",
+      "ok": true,
+      "detail": "missing: 建議下一步：揀你講過嘅「一眼睇得出」例子 in: 最大缺口：架構（E）有零散紀錄，但未有結構；要整理成一份可查、可以返到原件嘅知識庫。建議下一步：揀你講過嘅「一眼睇得出」例子，寫成一份帶例子同例外嘅標準，再試由結論返到原件。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "建議起點 heading 含目的",
+      "ok": true,
+      "detail": "missing: 為咗「一年內接到 5 個長期客戶」：建議起點 L3 · 落地陪跑 — 跑通一次真工作 in: 為咗「一年內接到 5 個長期客戶」：建議起點 L3 · 落地陪跑 — 跑通一次真工作"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "建議起點 desc",
+      "ok": true,
+      "detail": "missing: 你方向清楚、基礎已有。係時候用一件真實工作跑通一次 in: 為咗「一年內接到 5 個長期客戶」：建議起點 L3 · 落地陪跑 — 跑通一次真工作你方向清楚、基礎已有。係時候用一件真實工作跑通一次，順便交棒俾你嘅團隊或者未來嘅自己。揀一件真實工作，由頭到尾建一次：知識庫 → 規則 → 試跑 → 交棒。每個階段用新案例覆核，將發現寫返入方法。交付：跑通嘅系統＋回測案例＋交接文件。適"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "建議起點 steps",
+      "ok": true,
+      "detail": "missing: 交付：跑通嘅系統＋回測案例＋交接文件。 in: 為咗「一年內接到 5 個長期客戶」：建議起點 L3 · 落地陪跑 — 跑通一次真工作你方向清楚、基礎已有。係時候用一件真實工作跑通一次，順便交棒俾你嘅團隊或者未來嘅自己。揀一件真實工作，由頭到尾建一次：知識庫 → 規則 → 試跑 → 交棒。每個階段用新案例覆核，將發現寫返入方法。交付：跑通嘅系統＋回測案例＋交接文件。適"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "兩星期最細一步 目標",
+      "ok": true,
+      "detail": "missing: 目標：一年內接到 5 個長期客戶 in: 兩星期最細一步目標：一年內接到 5 個長期客戶停止再睇新課程、新工具兩星期。揀一件你識做七成嘅事，做一個可以交俾真人睇嘅最細成品（一頁、一個模板、一次幫人做），唔使完美。你話太難、未開始已經焦慮：將範圍縮到十分一，只做一個兩日內起得到嘅版本，其餘先劃走。兩星期後：帶住你做出嚟嘅成品（或者你試過嘅結果），再返嚟睇下一步。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "兩星期最細一步 state action",
+      "ok": true,
+      "detail": "missing: 停止再睇新課程、新工具兩星期 in: 兩星期最細一步目標：一年內接到 5 個長期客戶停止再睇新課程、新工具兩星期。揀一件你識做七成嘅事，做一個可以交俾真人睇嘅最細成品（一頁、一個模板、一次幫人做），唔使完美。你話太難、未開始已經焦慮：將範圍縮到十分一，只做一個兩日內起得到嘅版本，其餘先劃走。兩星期後：帶住你做出嚟嘅成品（或者你試過嘅結果），再返嚟睇下一步。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "兩星期最細一步 challenge",
+      "ok": true,
+      "detail": "missing: 你話太難、未開始已經焦慮：將範圍縮到十分一 in: 兩星期最細一步目標：一年內接到 5 個長期客戶停止再睇新課程、新工具兩星期。揀一件你識做七成嘅事，做一個可以交俾真人睇嘅最細成品（一頁、一個模板、一次幫人做），唔使完美。你話太難、未開始已經焦慮：將範圍縮到十分一，只做一個兩日內起得到嘅版本，其餘先劃走。兩星期後：帶住你做出嚟嘅成品（或者你試過嘅結果），再返嚟睇下一步。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "兩星期最細一步 結尾",
+      "ok": true,
+      "detail": "missing: 兩星期後：帶住你做出嚟嘅成品（或者你試過嘅結果），再返嚟睇下一步。 in: 兩星期最細一步目標：一年內接到 5 個長期客戶停止再睇新課程、新工具兩星期。揀一件你識做七成嘅事，做一個可以交俾真人睇嘅最細成品（一頁、一個模板、一次幫人做），唔使完美。你話太難、未開始已經焦慮：將範圍縮到十分一，只做一個兩日內起得到嘅版本，其餘先劃走。兩星期後：帶住你做出嚟嘅成品（或者你試過嘅結果），再返嚟睇下一步。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "四角度診斷 G",
+      "ok": true,
+      "detail": "missing: G · 目標（6/6 · 穩固） in: 四角度診斷G · 目標（6/6 · 穩固）目標清晰、有例子，可以直接設計流程。E · 架構（4/6 · 成形）有零散紀錄，但未有結構；要整理成一份可查、可以返到原件嘅知識庫。A · 代理（4/6 · 成形）有邊界意識，但未寫成助手跟得到嘅規則。R · 例行（5/6 · 穩固）已有迭代習慣，可以持續改善系統。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "四角度診斷 E",
+      "ok": true,
+      "detail": "missing: E · 架構（4/6 · 成形） in: 四角度診斷G · 目標（6/6 · 穩固）目標清晰、有例子，可以直接設計流程。E · 架構（4/6 · 成形）有零散紀錄，但未有結構；要整理成一份可查、可以返到原件嘅知識庫。A · 代理（4/6 · 成形）有邊界意識，但未寫成助手跟得到嘅規則。R · 例行（5/6 · 穩固）已有迭代習慣，可以持續改善系統。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "四角度診斷 A",
+      "ok": true,
+      "detail": "missing: A · 代理（4/6 · 成形） in: 四角度診斷G · 目標（6/6 · 穩固）目標清晰、有例子，可以直接設計流程。E · 架構（4/6 · 成形）有零散紀錄，但未有結構；要整理成一份可查、可以返到原件嘅知識庫。A · 代理（4/6 · 成形）有邊界意識，但未寫成助手跟得到嘅規則。R · 例行（5/6 · 穩固）已有迭代習慣，可以持續改善系統。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "四角度診斷 R",
+      "ok": true,
+      "detail": "missing: R · 例行（5/6 · 穩固） in: 四角度診斷G · 目標（6/6 · 穩固）目標清晰、有例子，可以直接設計流程。E · 架構（4/6 · 成形）有零散紀錄，但未有結構；要整理成一份可查、可以返到原件嘅知識庫。A · 代理（4/6 · 成形）有邊界意識，但未寫成助手跟得到嘅規則。R · 例行（5/6 · 穩固）已有迭代習慣，可以持續改善系統。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "四角度診斷 E diag",
+      "ok": true,
+      "detail": "missing: 有零散紀錄，但未有結構 in: 四角度診斷G · 目標（6/6 · 穩固）目標清晰、有例子，可以直接設計流程。E · 架構（4/6 · 成形）有零散紀錄，但未有結構；要整理成一份可查、可以返到原件嘅知識庫。A · 代理（4/6 · 成形）有邊界意識，但未寫成助手跟得到嘅規則。R · 例行（5/6 · 穩固）已有迭代習慣，可以持續改善系統。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "employee 報告冇創業者加問 panel",
+      "ok": true,
+      "detail": "null"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "CTA heading",
+      "ok": true,
+      "detail": "missing: 下一步：想我幫你手？ in: 下一步：想我幫你手？將呢份報告傳送俾我（阿南），我會睇完再同你傾：你而家最值得開始嘅一步係咩。分享／傳送結果WhatsApp 傳送Email 傳送了解 GEAR 課程你嘅答案而家只存喺你部裝置；按上面嘅掣先會交俾顧問。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "CTA 文案",
+      "ok": true,
+      "detail": "missing: 將呢份報告傳送俾我（阿南），我會睇完再同你傾：你而家最值得開始嘅一步係咩。 in: 下一步：想我幫你手？將呢份報告傳送俾我（阿南），我會睇完再同你傾：你而家最值得開始嘅一步係咩。分享／傳送結果WhatsApp 傳送Email 傳送了解 GEAR 課程你嘅答案而家只存喺你部裝置；按上面嘅掣先會交俾顧問。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "CTA 私隱提示",
+      "ok": true,
+      "detail": "missing: 你嘅答案而家只存喺你部裝置；按上面嘅掣先會交俾顧問。 in: 下一步：想我幫你手？將呢份報告傳送俾我（阿南），我會睇完再同你傾：你而家最值得開始嘅一步係咩。分享／傳送結果WhatsApp 傳送Email 傳送了解 GEAR 課程你嘅答案而家只存喺你部裝置；按上面嘅掣先會交俾顧問。"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp link 正確",
+      "ok": true,
+      "detail": "https://wa.me/85293841048?text=GEAR%20AI%20%E9%A1%A7%E5%95%8F%E5%88%9D%E6%AD%A5%"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：標題",
+      "ok": true,
+      "detail": "missing: GEAR AI 顧問初步診斷 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：日期",
+      "ok": true,
+      "detail": "missing: 日期： in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：身份",
+      "ok": true,
+      "detail": "missing: 身份：打工（受僱） in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：稱呼",
+      "ok": true,
+      "detail": "missing: 稱呼：陳大文 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：行業",
+      "ok": true,
+      "detail": "missing: 行業／工作：設計 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：團隊",
+      "ok": true,
+      "detail": "missing: 團隊：2–10 人 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：目的",
+      "ok": true,
+      "detail": "missing: 你想做成：開一間自己話事嘅設計工作室 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：最卡",
+      "ok": true,
+      "detail": "missing: 最卡：唔夠時間 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：目的狀態",
+      "ok": true,
+      "detail": "missing: 目的狀態：延緩（探索緊、未承諾） in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：難度",
+      "ok": true,
+      "detail": "missing: 難度：太難，未開始已經覺得焦慮 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：G 分",
+      "ok": true,
+      "detail": "missing: G 目標：6/6 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：E 分",
+      "ok": true,
+      "detail": "missing: E 架構：4/6 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：A 分",
+      "ok": true,
+      "detail": "missing: A 代理：4/6 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：R 分",
+      "ok": true,
+      "detail": "missing: R 例行：5/6 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：總分",
+      "ok": true,
+      "detail": "missing: 總分：19/24 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：建議起點",
+      "ok": true,
+      "detail": "missing: 建議起點：L3 · 落地陪跑 — 跑通一次真工作 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：最大缺口",
+      "ok": true,
+      "detail": "missing: 最大缺口：架構（E） in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：兩星期最細一步",
+      "ok": true,
+      "detail": "missing: 兩星期最細一步：停止再睇新課程、新工具兩星期。揀一件你識做七成嘅事 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：難度調整",
+      "ok": true,
+      "detail": "missing: 難度調整：你話太難、未開始已經焦慮 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：回答紀錄",
+      "ok": true,
+      "detail": "missing: — 回答紀錄 — in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：scope 動態 label",
+      "ok": true,
+      "detail": "missing: 你嘅 AI 系統係為自己用，定係要同公司／同事夾？：我自己一個用，唔使等批准 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "WhatsApp 摘要：題目原文",
+      "ok": true,
+      "detail": "missing: 唔考慮 AI、唔考慮錢同時間，你而家心底最想做成的係咩事？：開一間自己話事嘅設計工作室 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "Email link 正確",
+      "ok": true,
+      "detail": "mailto:delicclub@gmail.com?subject=GEAR%20AI%20%E9%A1%A7%E5%95%8F%E5%88%9D%E6%AD"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "Email subject 正確",
+      "ok": true,
+      "detail": "GEAR AI 顧問初步診斷報告｜陳大文"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "Email body 摘要",
+      "ok": true,
+      "detail": "missing: 總分：19/24 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：打工（受僱）\n稱呼：陳大文\n行業／工作：設計\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：開一間自己話事嘅設計工作室\n點解重要：想有返時間陪家人，亦想證明自己嘅方法得\n未來 12 個月：一年內接到 5 個長期客戶\n最卡：唔夠時間\n進行到：已經開"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "bookingUrl 正確",
+      "ok": true,
+      "detail": "https://www.delicclub.ai/courses/gear"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告有按鈕：share",
+      "ok": true,
+      "detail": "[\"share\",\"whatsapp\",\"email\",\"booking\",\"copy\",\"print\",\"edit\",\"restart\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告有按鈕：whatsapp",
+      "ok": true,
+      "detail": "[\"share\",\"whatsapp\",\"email\",\"booking\",\"copy\",\"print\",\"edit\",\"restart\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告有按鈕：email",
+      "ok": true,
+      "detail": "[\"share\",\"whatsapp\",\"email\",\"booking\",\"copy\",\"print\",\"edit\",\"restart\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告有按鈕：booking",
+      "ok": true,
+      "detail": "[\"share\",\"whatsapp\",\"email\",\"booking\",\"copy\",\"print\",\"edit\",\"restart\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告有按鈕：copy",
+      "ok": true,
+      "detail": "[\"share\",\"whatsapp\",\"email\",\"booking\",\"copy\",\"print\",\"edit\",\"restart\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告有按鈕：print",
+      "ok": true,
+      "detail": "[\"share\",\"whatsapp\",\"email\",\"booking\",\"copy\",\"print\",\"edit\",\"restart\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告有按鈕：edit",
+      "ok": true,
+      "detail": "[\"share\",\"whatsapp\",\"email\",\"booking\",\"copy\",\"print\",\"edit\",\"restart\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告有按鈕：restart",
+      "ok": true,
+      "detail": "[\"share\",\"whatsapp\",\"email\",\"booking\",\"copy\",\"print\",\"edit\",\"restart\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告按鈕文字：分享／傳送結果",
+      "ok": true,
+      "detail": "[\"分享／傳送結果\",\"WhatsApp 傳送\",\"Email 傳送\",\"了解 GEAR 課程\",\"複製結果摘要\",\"列印／存 PDF\",\"修改答案\",\"重新填寫\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告按鈕文字：WhatsApp 傳送",
+      "ok": true,
+      "detail": "[\"分享／傳送結果\",\"WhatsApp 傳送\",\"Email 傳送\",\"了解 GEAR 課程\",\"複製結果摘要\",\"列印／存 PDF\",\"修改答案\",\"重新填寫\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告按鈕文字：Email 傳送",
+      "ok": true,
+      "detail": "[\"分享／傳送結果\",\"WhatsApp 傳送\",\"Email 傳送\",\"了解 GEAR 課程\",\"複製結果摘要\",\"列印／存 PDF\",\"修改答案\",\"重新填寫\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告按鈕文字：了解 GEAR 課程",
+      "ok": true,
+      "detail": "[\"分享／傳送結果\",\"WhatsApp 傳送\",\"Email 傳送\",\"了解 GEAR 課程\",\"複製結果摘要\",\"列印／存 PDF\",\"修改答案\",\"重新填寫\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告按鈕文字：複製結果摘要",
+      "ok": true,
+      "detail": "[\"分享／傳送結果\",\"WhatsApp 傳送\",\"Email 傳送\",\"了解 GEAR 課程\",\"複製結果摘要\",\"列印／存 PDF\",\"修改答案\",\"重新填寫\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告按鈕文字：列印／存 PDF",
+      "ok": true,
+      "detail": "[\"分享／傳送結果\",\"WhatsApp 傳送\",\"Email 傳送\",\"了解 GEAR 課程\",\"複製結果摘要\",\"列印／存 PDF\",\"修改答案\",\"重新填寫\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告按鈕文字：修改答案",
+      "ok": true,
+      "detail": "[\"分享／傳送結果\",\"WhatsApp 傳送\",\"Email 傳送\",\"了解 GEAR 課程\",\"複製結果摘要\",\"列印／存 PDF\",\"修改答案\",\"重新填寫\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告按鈕文字：重新填寫",
+      "ok": true,
+      "detail": "[\"分享／傳送結果\",\"WhatsApp 傳送\",\"Email 傳送\",\"了解 GEAR 課程\",\"複製結果摘要\",\"列印／存 PDF\",\"修改答案\",\"重新填寫\"]"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "document.title 格式正確",
+      "ok": true,
+      "detail": "GEAR AI 顧問診斷報告｜陳大文｜2026/12/26"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "列印 header 有姓名同日期",
+      "ok": true,
+      "detail": "missing: 陳大文 in: GEAR AI 顧問初步診斷報告陳大文2026/12/26"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告 footer 有顧問資料",
+      "ok": true,
+      "detail": "missing: 阿南｜GEAR 課程設計者 in: 呢份係初步診斷，唔係最終建議。正式方向要對住你嘅真實案例再傾。阿南｜GEAR 課程設計者　·　GEAR｜智能時代的個人進化系統　·　v1.0"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "報告 footer 品牌版本",
+      "ok": true,
+      "detail": "missing: GEAR｜智能時代的個人進化系統 in: 呢份係初步診斷，唔係最終建議。正式方向要對住你嘅真實案例再傾。阿南｜GEAR 課程設計者　·　GEAR｜智能時代的個人進化系統　·　v1.0"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "複製摘要後 toast 提示",
+      "ok": true,
+      "detail": "missing: 已複製診斷結果 in: 已複製診斷結果"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "分享／傳送結果 fallback 有 toast 回饋",
+      "ok": true,
+      "detail": "missing: 已複製結果摘要 in: 已複製結果摘要，可以貼上傳送"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "列印模式：print-head 顯示",
+      "ok": true,
+      "detail": "{\"printHead\":\"block\",\"topbar\":\"none\",\"canvas\":\"none\",\"actions\":\"none\",\"bodyBg\":\"rgb(255, 255, 255)\",\"cardBg\":\"rgb(255, 255, 255)\"}"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "列印模式：topbar 隱藏",
+      "ok": true,
+      "detail": "{\"printHead\":\"block\",\"topbar\":\"none\",\"canvas\":\"none\",\"actions\":\"none\",\"bodyBg\":\"rgb(255, 255, 255)\",\"cardBg\":\"rgb(255, 255, 255)\"}"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "列印模式：canvas 隱藏",
+      "ok": true,
+      "detail": "{\"printHead\":\"block\",\"topbar\":\"none\",\"canvas\":\"none\",\"actions\":\"none\",\"bodyBg\":\"rgb(255, 255, 255)\",\"cardBg\":\"rgb(255, 255, 255)\"}"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "列印模式：動作按鈕隱藏",
+      "ok": true,
+      "detail": "{\"printHead\":\"block\",\"topbar\":\"none\",\"canvas\":\"none\",\"actions\":\"none\",\"bodyBg\":\"rgb(255, 255, 255)\",\"cardBg\":\"rgb(255, 255, 255)\"}"
+    },
+    {
+      "section": "Desktop：報告（employee / 分數 19 / L3）",
+      "name": "列印模式：body 白底",
+      "ok": true,
+      "detail": "rgb(255, 255, 255)"
+    },
+    {
+      "section": "Desktop：修改答案",
+      "name": "修改答案返第一站 q1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：修改答案",
+      "name": "修改答案後 p1 答案仍在",
+      "ok": true,
+      "detail": "開一間自己話事嘅設計工作室"
+    },
+    {
+      "section": "Desktop：修改答案",
+      "name": "修改答案後 p3 答案仍在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：修改答案",
+      "name": "修改答案後寶石仍亮",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：修改答案",
+      "name": "由修改答案回到報告仍有原本內容",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：重新填寫",
+      "name": "重新填寫回首頁",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：重新填寫",
+      "name": "重新填寫清空 localStorage",
+      "ok": true,
+      "detail": "null"
+    },
+    {
+      "section": "Desktop：重新填寫",
+      "name": "重新填寫後按鈕變返「開始旅程」",
+      "ok": true,
+      "detail": "[\"開始旅程\"]"
+    },
+    {
+      "section": "Desktop：重新填寫",
+      "name": "Desktop employee 全流程：console 無 error",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "Desktop：重新填寫",
+      "name": "Desktop employee 全流程：無 uncaught exception",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "Desktop：重新填寫",
+      "name": "Desktop employee 全流程：Network 無外部 http(s) 請求",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "Desktop：世界移動（鍵盤 / pointer / 站點 beacon）",
+      "name": "鍵盤 WASD 可移動角色",
+      "ok": true,
+      "detail": "{\"p0\":{\"x\":320,\"y\":1148},\"p1\":{\"x\":480.3170000000004,\"y\":1148}}"
+    },
+    {
+      "section": "Desktop：世界移動（鍵盤 / pointer / 站點 beacon）",
+      "name": "方向鍵可移動角色",
+      "ok": true,
+      "detail": "{\"p1\":{\"x\":480.3170000000004,\"y\":1148},\"p2\":{\"x\":480.3170000000004,\"y\":1034.4871666666684}}"
+    },
+    {
+      "section": "Desktop：世界移動（鍵盤 / pointer / 站點 beacon）",
+      "name": "Pointer 點擊地面可移動角色",
+      "ok": true,
+      "detail": "{\"beforePtr\":{\"x\":480.3170000000004,\"y\":1034.4871666666684},\"afterPtr\":{\"x\":695.7512969949622,\"y\":1106.5207932454352},\"movedPtr\":227.15805000000034}"
+    },
+    {
+      "section": "Desktop：世界移動（鍵盤 / pointer / 站點 beacon）",
+      "name": "行到站點附近自動打開該站對話卡",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：世界移動（鍵盤 / pointer / 站點 beacon）",
+      "name": "點站點標籤可打開該站對話卡",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：世界移動（鍵盤 / pointer / 站點 beacon）",
+      "name": "HUD「開始回答」按鈕可打開對話卡",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：世界移動（鍵盤 / pointer / 站點 beacon）",
+      "name": "Desktop 世界互動：console 無 error",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "Desktop：世界移動（鍵盤 / pointer / 站點 beacon）",
+      "name": "Desktop 世界互動：無 uncaught exception",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "Desktop：世界移動（鍵盤 / pointer / 站點 beacon）",
+      "name": "Desktop 世界互動：Network 無外部 http(s) 請求",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "why 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "now 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "G 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "E 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "A 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "R 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "揀創業後站數自動變 9（創業加問 1 站）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "scope 題目跟 founder PERSONAS.scopeQ",
+      "ok": true,
+      "detail": "你最想 AI 幫你頂住生意邊一面？"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "founder scope 選項 4 個",
+      "ok": true,
+      "detail": "[\"客戶交付／服務\",\"內容同市場推廣\",\"營運同行政\",\"未定，想先理順\"]"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "trade label 跟 founder",
+      "ok": true,
+      "detail": "你做緊咩生意或服務？"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "trade placeholder 跟 founder",
+      "ok": true,
+      "detail": "例：設計工作室、網店、顧問服務、內容創作"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "team label 跟 founder",
+      "ok": true,
+      "detail": "你而家有幾多人幫手？（包括兼職、外包）"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業分支多咗創業者花園一站",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業者花園 kicker",
+      "ok": true,
+      "detail": "missing: 創業者加問 in: 創業者加問 · 品牌 · 內容 · 產品"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "f1 題目原文",
+      "ok": true,
+      "detail": "missing: 品牌｜哪怕冇人俾錢，你都癡迷咗多年嘅係咩？ in: 品牌｜哪怕冇人俾錢，你都癡迷咗多年嘅係咩？你幫自己解決過、而其他人仍然苦惱嘅問題係咩？"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "founder 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業報告有「創業者加問」panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業者加問 heading",
+      "ok": true,
+      "detail": "missing: 創業者加問：品牌／內容／產品 in: 創業者加問：品牌／內容／產品品牌（點解揀你）：我幫自己搞掂過報價同接案流程內容（邊個認識你）：剛開始接案嘅設計師產品（你做咩）：一份接案報價檢查表"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業者加問 f1",
+      "ok": true,
+      "detail": "missing: 品牌（點解揀你）：我幫自己搞掂過報價同接案流程 in: 創業者加問：品牌／內容／產品品牌（點解揀你）：我幫自己搞掂過報價同接案流程內容（邊個認識你）：剛開始接案嘅設計師產品（你做咩）：一份接案報價檢查表"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業者加問 f2",
+      "ok": true,
+      "detail": "missing: 內容（邊個認識你）：剛開始接案嘅設計師 in: 創業者加問：品牌／內容／產品品牌（點解揀你）：我幫自己搞掂過報價同接案流程內容（邊個認識你）：剛開始接案嘅設計師產品（你做咩）：一份接案報價檢查表"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業者加問 f3",
+      "ok": true,
+      "detail": "missing: 產品（你做咩）：一份接案報價檢查表 in: 創業者加問：品牌／內容／產品品牌（點解揀你）：我幫自己搞掂過報價同接案流程內容（邊個認識你）：剛開始接案嘅設計師產品（你做咩）：一份接案報價檢查表"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業身份透鏡",
+      "ok": true,
+      "detail": "missing: 以你「創業（自己生意／一人公司）」嚟講 in: 以你「創業（自己生意／一人公司）」嚟講你嘅時間就係成本。先將你最值錢嘅判斷（接客、報價、交付標準）寫低，用 AI 頂住重複工序；最後決定同報價權留喺你手。你想由呢度入手：客戶交付／服務"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業 scope 顯示",
+      "ok": true,
+      "detail": "missing: 你想由呢度入手：客戶交付／服務 in: 以你「創業（自己生意／一人公司）」嚟講你嘅時間就係成本。先將你最值錢嘅判斷（接客、報價、交付標準）寫低，用 AI 頂住重複工序；最後決定同報價權留喺你手。你想由呢度入手：客戶交付／服務"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業報告總分 18 / 24",
+      "ok": true,
+      "detail": "missing: 總分 18 / 24 in: 總分 18 / 24　·　最大缺口：目標（G）"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業報告 L3",
+      "ok": true,
+      "detail": "L3 · 落地陪跑"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業 WhatsApp 摘要身份",
+      "ok": true,
+      "detail": "missing: 身份：創業（自己生意／一人公司） in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：創業（自己生意／一人公司）\n稱呼：阿創業\n行業／工作：設計工作室\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：做一個自己品牌\n點解重要：想證明自己嘅方法得\n未來 12 個月：推出第一件產品\n最卡：方向未清，未諗到點開始\n進行到：仲係諗緊\n最唔想"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "創業 WhatsApp 摘要 創業者答案",
+      "ok": true,
+      "detail": "missing: 品牌｜哪怕冇人俾錢，你都癡迷咗多年嘅係咩？你幫自己解決過、而其他人仍然苦惱嘅問題係咩？：我幫自己搞掂過報價同接案流程 in: GEAR AI 顧問初步診斷\n日期：26/12/2026\n身份：創業（自己生意／一人公司）\n稱呼：阿創業\n行業／工作：設計工作室\n團隊：2–10 人\n\n— 你心底想做嘅事 —\n你想做成：做一個自己品牌\n點解重要：想證明自己嘅方法得\n未來 12 個月：推出第一件產品\n最卡：方向未清，未諗到點開始\n進行到：仲係諗緊\n最唔想"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "Desktop 創業分支：console 無 error",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "Desktop 創業分支：無 uncaught exception",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "Desktop：創業分支（創業者花園 f1/f2/f3）",
+      "name": "Desktop 創業分支：Network 無外部 http(s) 請求",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "Mobile 390×844：Landing / 遊戲中 / bottom sheet",
+      "name": "Mobile Landing 無橫向溢出",
+      "ok": true,
+      "detail": "{\"sw\":390,\"cw\":390,\"iw\":390,\"sh\":844,\"ih\":844}"
+    },
+    {
+      "section": "Mobile 390×844：Landing / 遊戲中 / bottom sheet",
+      "name": "Mobile 開始按鈕喺 viewport 內",
+      "ok": true,
+      "detail": "{\"left\":31,\"right\":359,\"top\":663.75,\"bottom\":715.75,\"w\":328,\"h\":52,\"vw\":390,\"vh\":844}"
+    },
+    {
+      "section": "Mobile 390×844：Landing / 遊戲中 / bottom sheet",
+      "name": "Mobile 對話卡係 bottom sheet（貼底、高約 70vh）",
+      "ok": true,
+      "detail": "{\"left\":0,\"right\":390,\"top\":253.203125,\"bottom\":844,\"w\":390,\"h\":590.796875,\"vh\":844,\"vw\":390}"
+    },
+    {
+      "section": "Mobile 390×844：Landing / 遊戲中 / bottom sheet",
+      "name": "Mobile 對話卡闊度貼齊 viewport",
+      "ok": true,
+      "detail": "{\"left\":0,\"right\":390,\"top\":253.203125,\"bottom\":844,\"w\":390,\"h\":590.796875,\"vh\":844,\"vw\":390}"
+    },
+    {
+      "section": "Mobile 390×844：Landing / 遊戲中 / bottom sheet",
+      "name": "Mobile input font-size >= 16px",
+      "ok": true,
+      "detail": "16px"
+    },
+    {
+      "section": "Mobile 390×844：Landing / 遊戲中 / bottom sheet",
+      "name": "Mobile 無橫向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Mobile 390×844：Landing / 遊戲中 / bottom sheet",
+      "name": "Mobile HUD 關閉按鈕喺 viewport 內",
+      "ok": true,
+      "detail": "{\"left\":347.78125,\"right\":378,\"top\":274.203125,\"bottom\":304.203125}"
+    },
+    {
+      "section": "Mobile 390×844：Landing / 遊戲中 / bottom sheet",
+      "name": "Mobile 選項 ≥ 52px 高",
+      "ok": true,
+      "detail": "{\"count\":6,\"minH\":54,\"labelFont\":17}"
+    },
+    {
+      "section": "Mobile 390×844：Landing / 遊戲中 / bottom sheet",
+      "name": "Mobile 題目字體足夠大",
+      "ok": true,
+      "detail": "{\"count\":6,\"minH\":54,\"labelFont\":17}"
+    },
+    {
+      "section": "Mobile 390×844：Landing / 遊戲中 / bottom sheet",
+      "name": "Mobile HUD 按鈕喺 viewport 內且可點",
+      "ok": true,
+      "detail": "{\"left\":23,\"right\":367,\"top\":774,\"bottom\":820,\"text\":\"前往下一站\"}"
+    },
+    {
+      "section": "Mobile 390×844：Landing / 遊戲中 / bottom sheet",
+      "name": "Mobile canvas 尺寸正確",
+      "ok": true,
+      "detail": "{\"w\":390,\"h\":844}"
+    },
+    {
+      "section": "Mobile 390×844：Landing / 遊戲中 / bottom sheet",
+      "name": "Mobile 世界無橫向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Mobile 390×844：報告排版",
+      "name": "Mobile 報告無橫向溢出",
+      "ok": true,
+      "detail": "{\"ov\":false,\"radarW\":250,\"lensCount\":4,\"badBtns\":[],\"cardLeft\":10,\"cardRight\":380,\"vw\":390}"
+    },
+    {
+      "section": "Mobile 390×844：報告排版",
+      "name": "Mobile 報告雷達圖正常",
+      "ok": true,
+      "detail": "{\"ov\":false,\"radarW\":250,\"lensCount\":4,\"badBtns\":[],\"cardLeft\":10,\"cardRight\":380,\"vw\":390}"
+    },
+    {
+      "section": "Mobile 390×844：報告排版",
+      "name": "Mobile 報告按鈕全部喺 viewport 內",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "Mobile 390×844：報告排版",
+      "name": "Mobile 390×844：console 無 error",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "Mobile 390×844：報告排版",
+      "name": "Mobile 390×844：無 uncaught exception",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "Mobile 390×844：報告排版",
+      "name": "Mobile 390×844：Network 無外部 http(s) 請求",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "prefers-reduced-motion：可正常運作",
+      "name": "reduced-motion 有傳入 Phaser scene",
+      "ok": true,
+      "detail": "{\"reduced\":true,\"mode\":\"journey\"}"
+    },
+    {
+      "section": "prefers-reduced-motion：可正常運作",
+      "name": "why 最後一題按鈕係「完成此站」",
+      "ok": true,
+      "detail": "完成此站"
+    },
+    {
+      "section": "prefers-reduced-motion：可正常運作",
+      "name": "reduced-motion 下流程照跑",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "prefers-reduced-motion：可正常運作",
+      "name": "reduced-motion：console 無 error",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "prefers-reduced-motion：可正常運作",
+      "name": "reduced-motion：無 uncaught exception",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "section": "prefers-reduced-motion：可正常運作",
+      "name": "reduced-motion：Network 無外部 http(s) 請求",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "finishedAt": "2026-12-26T08:09:46.148Z"
+}
